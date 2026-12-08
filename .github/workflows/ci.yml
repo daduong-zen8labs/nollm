@@ -1,0 +1,10 @@
+name: ci
+
+on: [push, pull_request]
+
+jobs:
+  nothing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Do nothing
+        run: "true"

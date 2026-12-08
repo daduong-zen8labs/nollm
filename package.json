@@ -1,0 +1,13 @@
+{
+  "name": "nollm",
+  "version": "1.0.0",
+  "description": "The most reliable AI agent is the one you never prompted. Prompt nothing. Ship nowhere.",
+  "bin": {
+    "nollm": "bin/nollm.js"
+  },
+  "files": [
+    "bin/nollm.js"
+  ],
+  "keywords": ["ai", "llm", "agent", "nothing", "joke", "vibe-coding"],
+  "license": "MIT"
+}
