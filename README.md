@@ -1,10 +1,10 @@
 # nollm
 
-![hallucinations](https://img.shields.io/badge/hallucinations-0-brightgreen)
-![tokens burned](https://img.shields.io/badge/tokens%20burned-0-brightgreen)
-![prod deleted](https://img.shields.io/badge/prod%20deleted-0-brightgreen)
-![image size](https://img.shields.io/badge/docker%20image-0%20MB-blue)
-![build](https://img.shields.io/badge/build-passing-brightgreen)
+![hallucinations](assets/badges/hallucinations.svg)
+![tokens burned](assets/badges/tokens-burned.svg)
+![prod deleted](assets/badges/prod-deleted.svg)
+![image size](assets/badges/image-size.svg)
+[![build](https://github.com/daduong-zen8labs/nollm/actions/workflows/ci.yml/badge.svg)](https://github.com/daduong-zen8labs/nollm/actions/workflows/ci.yml)
 
 The most reliable AI agent is the one you never prompted.
 
